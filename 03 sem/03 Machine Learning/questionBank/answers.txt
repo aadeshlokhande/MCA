@@ -1,0 +1,39 @@
+Unit I – Introduction to Machine Learning
+No.	Topic	Covered Questions
+1	Types of Machine Learning
+2	Need and Challenges of Machine Learning
+3	How Machine Learning Works (Steps)
+4	Reinforcement Learning
+5	Supervised vs Unsupervised Learning
+
+Unit II – Introduction to Neural Network
+No.	Topic	Covered Questions
+6	Artificial Neural Network: Structure, Components and Layers
+7	ANN vs Biological Neural Network
+8	Types of Neural Networks
+9	Forward Propagation and Backpropagation
+10	Activation Functions and McCulloch-Pitts Neuron
+
+Unit III – Introduction to Optimization Techniques
+No.	Topic	Covered Questions
+11	Gradient Descent: Steps and Variants
+12	Newton's Method and Gradient Descent
+13	Random Search and Adaptive Random Search
+14	Nelder-Mead (Downhill Simplex) Method
+15	Optimization Techniques Comparison
+
+Unit IV – Learning with Regression and Trees
+No.	Topic	Covered Questions
+16	Linear Regression: Types, Cost Function and Assumptions
+17	Linear Regression: Parameter Estimation, Slope and Intercept
+18	Linear Regression Evaluation Metrics
+19	Logistic Regression and Comparison with Linear Regression
+20	Decision Trees and CART Algorithm
+
+Unit V – Learning with Classification and Clustering
+No.	Topic	Covered Questions
+21	Classification Metrics and Confusion Matrix
+22	Rule-Based Classification and Bayesian Belief Networks
+23	Support Vector Machine (Hard Margin, Soft Margin and Kernel Trick)
+24	K-Means Clustering Algorithm
+25	HMM Algorithms and RBF Network
